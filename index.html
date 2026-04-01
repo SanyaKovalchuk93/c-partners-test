@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rewards</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__logo">Rewards App</div>
+      <nav class="tabs-nav">
+        <button class="tab-btn active" data-tab="rewards">Rewards</button>
+        <button class="tab-btn" data-tab="info">Info</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+
+
+    <section class="tab-content active" id="tab-rewards">
+      <div class="section-header">
+        <h1 class="section-title">Your Rewards</h1>
+        <p class="section-subtitle">Open your cards to reveal what you've earned.</p>
+        <div class="timer-block" id="timerBlock">
+          <span class="timer-label">Auto-reveal in</span>
+          <span class="timer-countdown" id="timer">10</span>
+          <span class="timer-label">sec</span>
+        </div>
+      </div>
+
+
+      <div class="cards-desktop">
+        <div class="cards-track" id="cardsTrackDesktop">
+          <div class="card" data-index="0">
+            <div class="card__inner">
+              <div class="card__back"></div>
+              <div class="card__front">
+                <div class="card__image card__img--1"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Emblem of Valor</h3>
+                  <p class="card__desc">Awarded to those who dare face the unknown. A symbol of courage worn by the few.</p>
+                  <span class="card__rarity rarity--gold">Legendary</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-index="1">
+            <div class="card__inner">
+              <div class="card__back"></div>
+              <div class="card__front">
+                <div class="card__image card__img--2"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Arcane Crystal</h3>
+                  <p class="card__desc">A shard of pure magic, crystallized from the heart of an ancient storm.</p>
+                  <span class="card__rarity rarity--purple">Epic</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" data-index="2">
+            <div class="card__inner">
+              <div class="card__back"></div>
+              <div class="card__front">
+                <div class="card__image card__img--3"></div>
+                <div class="card__body">
+                  <h3 class="card__title">Shadow Relic</h3>
+                  <p class="card__desc">Forged in darkness, this relic carries secrets of a forgotten civilization.</p>
+                  <span class="card__rarity rarity--blue">Rare</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="cards-mobile">
+        <button class="nav-btn" id="prevBtn" aria-label="Previous">&#8592;</button>
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="carouselTrack">
+            <div class="card" data-index="0">
+              <div class="card__inner">
+                <div class="card__back"></div>
+                <div class="card__front">
+                  <div class="card__image card__img--1"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Emblem of Valor</h3>
+                    <p class="card__desc">Awarded to those who dare face the unknown. A symbol of courage worn by the few.</p>
+                    <span class="card__rarity rarity--gold">Legendary</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-index="1">
+              <div class="card__inner">
+                <div class="card__back"></div>
+                <div class="card__front">
+                  <div class="card__image card__img--2"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Arcane Crystal</h3>
+                    <p class="card__desc">A shard of pure magic, crystallized from the heart of an ancient storm.</p>
+                    <span class="card__rarity rarity--purple">Epic</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-index="2">
+              <div class="card__inner">
+                <div class="card__back"></div>
+                <div class="card__front">
+                  <div class="card__image card__img--3"></div>
+                  <div class="card__body">
+                    <h3 class="card__title">Shadow Relic</h3>
+                    <p class="card__desc">Forged in darkness, this relic carries secrets of a forgotten civilization.</p>
+                    <span class="card__rarity rarity--blue">Rare</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="nav-btn" id="nextBtn" aria-label="Next">&#8594;</button>
+      </div>
+
+      <div class="open-cards-wrap">
+        <button class="open-cards-btn" id="openCardsBtn">Open Cards</button>
+      </div>
+    </section>
+
+
+    <section class="tab-content" id="tab-info">
+      <div class="section-header">
+        <h1 class="section-title">Information</h1>
+        <p class="section-subtitle">Learn more about the rewards program.</p>
+      </div>
+
+      <div class="info-container">
+        <details class="info-details">
+          <summary class="info-summary">What is this program?</summary>
+          <div class="info-details__body">
+            <p>This is an exclusive rewards platform designed for active participants. Our system grants access to rare digital artifacts, collectible items, and special rewards.</p>
+            <p>Every card carries a unique signature, ensuring authenticity for every item in your collection.</p>
+            <p>The platform has been running for several years, rewarding thousands of participants worldwide with curated digital collectibles.</p>
+          </div>
+        </details>
+
+        <details class="info-details">
+          <summary class="info-summary">How do Rewards work?</summary>
+          <div class="info-details__body">
+            <p>Rewards are distributed based on your activity and engagement. Each cycle introduces new cards with varying rarity tiers.</p>
+            <ul>
+              <li><strong>Common</strong> — Available to all participants</li>
+              <li><strong>Rare</strong> — Unlocked after 10 completed cycles</li>
+              <li><strong>Epic</strong> — Earned through special achievements</li>
+              <li><strong>Legendary</strong> — Reserved for top 1% of collectors</li>
+            </ul>
+            <p>Cards are permanently tied to your account and cannot be transferred.</p>
+          </div>
+        </details>
+
+        <details class="info-details">
+          <summary class="info-summary">Rarity & Value</summary>
+          <div class="info-details__body">
+            <p>The value of each card depends on rarity tier, historical significance, and community demand. Legendary cards carry the highest prestige.</p>
+            <p>Special edition cards released during seasonal events carry metadata certifying their limited nature.</p>
+            <p>Cards are never deprecated — they remain in your collection indefinitely.</p>
+            <p>The Arcane Crystal, for example, was issued only 333 times across all regions.</p>
+          </div>
+        </details>
+
+        <details class="info-details">
+          <summary class="info-summary">Terms & Rules</summary>
+          <div class="info-details__body">
+            <p>Each account is entitled to one card reveal per reward cycle. Attempting to circumvent this will result in disqualification.</p>
+            <p>The platform reserves the right to modify reward structure at any time. Previously issued cards remain valid.</p>
+            <p>Disputes must be submitted through official support within 30 days. All decisions by the moderation team are final.</p>
+            <p>By participating you agree to these terms in full.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="popup-overlay" id="popupOverlay" role="dialog" aria-modal="true">
+    <div class="popup">
+      <button class="popup__close" id="popupClose" aria-label="Close">✕</button>
+      <div class="popup__icon" id="popupIcon"></div>
+      <h2 class="popup__title" id="popupTitle"></h2>
+      <p class="popup__desc" id="popupDesc"></p>
+      <p class="popup__hint">Click on any card to learn more details.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
